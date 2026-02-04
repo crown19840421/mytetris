@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>经典俄罗斯方块</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="header">
+            <h1>俄罗斯方块</h1>
+            <div class="stats-container">
+                <div class="stat-item">分数: <span id="score">0</span></div>
+                <div class="stat-item">等级: <span id="level">1</span></div>
+                <div class="stat-item">行数: <span id="lines">0</span></div>
+            </div>
+        </div>
+        
+        <div class="game-board-wrapper">
+            <canvas id="tetris"></canvas>
+            <div class="side-panel">
+                <div class="next-piece-container">
+                    <p>下一个</p>
+                    <canvas id="next"></canvas>
+                </div>
+            </div>
+            <div id="game-over" class="hidden">
+                <div class="message">游戏结束</div>
+                <button id="restart-btn">重新开始</button>
+            </div>
+        </div>
+
+        <div class="controls">
+            <div class="control-row">
+                <button id="pause-btn" class="control-btn">暂停</button>
+                <button id="rotate-btn" class="control-btn">旋转</button>
+            </div>
+            <div class="control-row">
+                <button id="left-btn" class="control-btn">左移</button>
+                <button id="down-btn" class="control-btn">加速</button>
+                <button id="right-btn" class="control-btn">右移</button>
+            </div>
+            <div class="control-row">
+                <button id="drop-btn" class="control-btn full-width">直接下落</button>
+            </div>
+        </div>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>
